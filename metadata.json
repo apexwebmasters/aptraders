@@ -1,0 +1,5 @@
+{
+  "name": "AP Traders POS & Inventory",
+  "description": "A comprehensive Point of Sale and Inventory management system for a hardware and paint store in Hyderabad. Features barcode scanning support, local dialect search, and inventory tracking.",
+  "requestFramePermissions": []
+}
